@@ -1,0 +1,20 @@
+[
+  {
+    "name": "octocat/Hello-World",
+    "url": "https://github.com/octocat/Hello-World",
+    "description": "An example repository to demonstrate GitHub features.",
+    "starred": "2024-01-15"
+  },
+  {
+    "name": "github/docs",
+    "url": "https://github.com/github/docs",
+    "description": "Documentation and examples for GitHub.",
+    "starred": "2024-02-02"
+  },
+  {
+    "name": "octo-org/octo-repo",
+    "url": "https://github.com/octo-org/octo-repo",
+    "description": "Sample organization repo used for demos.",
+    "starred": "2024-03-21"
+  }
+]
